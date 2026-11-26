@@ -2,6 +2,8 @@
 
 I have 4 years of experience turning business data into dashboards, KPIs and decisions. I work mostly with **Google BigQuery, SQL, Python and Power BI**.
 
+📍 Riyadh, Saudi Arabia · **Open to relocate**
+
 #### 💼 Experience
 
 **Data Analyst - POWR eSports** (Riyadh, Oct 2024 - Present)
